@@ -170,6 +170,17 @@
   .alternativeseconomiques{ --accent: var(--alternativeseconomiques); }
   .pressreader{ --accent: var(--pressreader); }
   .tout{ --accent: var(--tout); }
+  .musicme{ --accent: #c2185b; }
+  .nyt{ --accent: #121212; }
+  .nyt .nom img{ height:1.3rem; width:1.3rem; margin-right:0.45rem; vertical-align:-0.15rem; }
+  .actions{ display:flex; justify-content:space-between; align-items:flex-end; gap:0.75rem; }
+  .actions .action{ text-decoration:none; }
+  /* toute la carte mène au site ; le bouton Coupon reste cliquable par-dessus */
+  .principal::after{ content:""; position:absolute; inset:0; }
+  .actions .coupon{ text-transform:none; position:relative; z-index:1; border:1px solid var(--accent); padding:0.35rem 0.7rem; }
+  .coupon:hover{ background:var(--accent); color:#fff; }
+  .humanite{ --accent: #f23c47; }
+  .titre-card .logo{ display:block; height:1.6rem; width:auto; max-width:100%; object-fit:contain; object-position:left; }
   
 
   footer{
@@ -213,6 +224,31 @@
       </span>
     </a>
 
+    <a class="titre-card humanite" href="https://bnf.idm.oclc.org/login?qurl=https%3A%2F%2Fnouveau.europresse.com%2Faccess%2Fip%2Fdefault.aspx%3Fun%3DD000067U_1%26ReturnUrl%3D%252Faccess%252Fip%252Fdefault.aspx%253Fun%253DD000067U_1%2526ReturnUrl%253D%25252FPDF%25252FEdition%25253FsourceCode%25253DHU_P" target="_blank" rel="noopener">
+      <div>
+        <div class="nom"><img class="logo" src="data:image/webp;base64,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" alt="L’Humanité"></div>
+        <div class="baseline">Le quotidien, en PDF via Europresse</div>
+      </div>
+      <span class="action">
+        Accéder
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+      </span>
+    </a>
+
+    <div class="titre-card nyt">
+      <div>
+        <div class="nom"><img src="data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+TmV3IFlvcmsgVGltZXM8L3RpdGxlPjxwYXRoIGQ9Ik0yMS4yNzIsMTQuODE1aC0wLjA5OGMtMC43NDcsMi4wNDktMi4zMzUsMy42ODEtNC4zNjMsNC40ODN2LTQuNDgzbDIuNDQ0LTIuMTgybC0yLjQ0NC0yLjE4MlY3LjM5NyBjMi4xMzgsMC4wMDYsMy44ODUtMS43MDMsMy45MjctMy44NGMwLTIuNjI5LTIuNTA5LTMuNTU2LTMuOTI3LTMuNTU2Yy0wLjM2Ny0wLjAwNy0wLjczNCwwLjAzMy0xLjA5MSwwLjEydjAuMTMxaDAuNTU2IGMwLjgwMS0wLjE0MSwxLjU2NSwwLjM5NCwxLjcwNiwxLjE5NUMxNy45OSwxLjQ5MSwxNy45OTYsMS41MzcsMTgsMS41ODNjLTAuMDMzLDAuNzg5LTAuNywxLjQwMS0xLjQ4OCwxLjM2NyBjLTAuMDItMC4wMDEtMC4wNDEtMC4wMDItMC4wNjEtMC4wMDRjLTIuNDQ0LDAtNS4zMjMtMS45ODUtOC40NTQtMS45ODVDNS41NDcsMC44MywzLjQ0OCwyLjY5MiwzLjI4NCw1LjEzOSBDMy4yMDgsNi42NzEsNC4yNTgsOC4wMzEsNS43Niw4LjM0NnYtMC4xMkM1LjMwMSw3LjkzMSw1LjA0MSw3LjQwNyw1LjA4NCw2Ljg2MmMwLjA3NC0xLjAxNSwwLjk1Ny0xLjc3OSwxLjk3My0xLjcwNSBDNy4wNjgsNS4xNTksNy4wOCw1LjE2LDcuMDkxLDUuMTYxYzIuNjI5LDAsNi44NzIsMi4xODIsOS41MDEsMi4xODJoMC4wOTh2My4xNDJsLTIuNDQ0LDIuMTgybDIuNDQ0LDIuMTgydjQuNTQ5IGMtMC45NzgsMC4zMjItMi4wMDMsMC40ODEtMy4wMzMsMC40NjljLTEuNjczLDAuMDg0LTMuMzE4LTAuNDU2LTQuNjE0LTEuNTE2bDQuNDI5LTEuOTg1VjcuNDUxbC02LjE5NiwyLjcyNyBjMC41OTItMS43NSwxLjg5NS0zLjE2OCwzLjU4OS0zLjkwNVY2LjE3NWMtNC41MTYsMS4wMDQtOC4xMzgsNC4yNDMtOC4xMzgsOC43MDVjMCw1LjE5Myw0LjAyNSw5LjEyLDkuODE4LDkuMTIgYzYuMDExLDAsOC43MjctNC4zNjMsOC43MjctOC44MTRWMTQuODE1eiBNOC44NTgsMTguMTg2Yy0xLjM2My0xLjM2Mi0yLjA5MS0zLjIzNS0yLjAwNy01LjE2Yy0wLjAxNi0wLjg4LDAuMTA5LTEuNzU2LDAuMzcxLTIuNTk2IGwyLjA1MS0wLjkzOHY4LjQ3Nkw4Ljg1OCwxOC4xODZ6Ii8+PC9zdmc+" alt="">The New York Times</div>
+        <div class="baseline">Quotidien américain en ligne</div>
+      </div>
+      <div class="actions">
+        <a class="action principal" href="https://www.nytimes.com/" target="_blank" rel="noopener" aria-label="Accéder au New York Times">
+          Accéder
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+        <a class="action coupon" href="https://nytimes.com/subscription/promotions/lp3FURL.html?campaignId=8RHXJ&amp;gift_code=8df078f005d2b885" target="_blank" rel="noopener">COUPON 72h</a>
+      </div>
+    </div>
+
     <a class="titre-card europresse" href="https://bnf.idm.oclc.org/login?url=https://nouveau.europresse.com/access/ip/default.aspx?un=D000067U_1" target="_blank" rel="noopener">
       <div>
         <div class="nom">Europresse</div>
@@ -250,6 +286,17 @@
       <div>
         <div class="nom">IndexPresse / Généralis</div>
         <div class="baseline">Des articles de magazines de la presse française</div>
+      </div>
+      <span class="action">
+        Accéder
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+      </span>
+    </a>
+
+    <a class="titre-card musicme" href="https://bnf.idm.oclc.org/login?url=https://bnf.mt.musicme.com" target="_blank" rel="noopener">
+      <div>
+        <div class="nom">musicMe</div>
+        <div class="baseline">Musique en ligne</div>
       </div>
       <span class="action">
         Accéder

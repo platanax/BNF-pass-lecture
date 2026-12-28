@@ -1,5 +1,5 @@
 # Description
-Cette page a pour vocation de rendre simple l'accès au contenu **Presse** mis à disposition par la BNF, en remplacement de [EasyBNF](https://easybnf.fr/) qui ne fonctionne plus.
+Cette page a pour vocation de rendre simple l'accès au contenu **Presse** mis à disposition par la BNF, en remplacement de [EasyBNF](https://easybnf.fr/) qui n'a plus fonctionné pendant de nombreux mois. Il a été repris depuis et d'autres ont aussi vu le jour [BnF Access](https://bnfaccess.fr) [Easy-BnF](https://www.easy-bnf.fr/), etc...
 
 Les liens mis à disposition dans la page sont une sélection personnelle parmi les ressources accessibles sur le site de la BNF via un **Pass BnF lecture illimité**.
 
